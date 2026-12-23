@@ -13,10 +13,10 @@
     "generate-types": "wrangler types"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.4.3",
-    "@astrojs/node": "^11.1.9",
+    "@astrojs/cloudflare": "^15.0.0",
+    "@astrojs/node": "^11.2.2",
     "@supabase/supabase-js": "^2.117.3",
-    "astro": "^7.4.4",
+    "astro": "^7.5.3",
     "resend": "^6.32.1",
     "stripe": "^23.0.0",
     "wrangler": "^4.149.0"

@@ -569,7 +569,21 @@
         }
 
         const closeModalBtn = document.getElementById("closeModalBtn");
+        
+        // フッター8回タップで管理画面へ移動
+        const footer = document.querySelector("footer");
+        let footerTapCount = 0;
 
+        if (footer) {
+          footer.addEventListener("click", () => {
+            footerTapCount++;
+
+            if (footerTapCount >= 8) {
+              window.location.href = "/admin/reservations";
+            }
+          });
+        }
+        
         const now = new Date();
         const yearNow = now.getFullYear();
         const monthNow = String(now.getMonth() + 1).padStart(2, "0");
