@@ -5,9 +5,5 @@ import cloudflare from '@astrojs/cloudflare';
 
 export default defineConfig({
   output: 'server',
-  adapter: cloudflare({
-    workerEntryPoint: {
-      path: 'src/worker.ts',
-    },
-  }),
+  adapter: cloudflare(),
 });
